@@ -1,14 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🍽️ Grimório Culinário
 
-# Run and deploy your AI Studio app
+O **Grimório Culinário** é um projeto de site de receitas desenvolvido com a proposta de oferecer uma experiência imersiva, como se o usuário estivesse folheando um **livro de receitas mágico**. O foco do projeto é unir organização, estética e funcionalidade, tornando o preparo de receitas mais intuitivo e agradável.
 
-This contains everything you need to run your app locally.
+O site permite visualizar receitas detalhadas, consultar modos de preparo e ingredientes, além de oferecer ferramentas auxiliares para facilitar o dia a dia na cozinha.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1A-JtyjoUJAAPTxGSb_nsxtLI0KsBQpa9
+---
 
-## Run Locally
+## ✨ Funcionalidades
+
+- 📖 Exibição de receitas em formato de “livro de receitas”
+- 🧾 Listagem organizada de ingredientes e modo de preparo
+- ⚖️ Conversor de medidas culinárias  
+  - Gramas ↔ colheres ↔ xícaras
+- 💬 Chat com inteligência artificial para tirar dúvidas sobre receitas e preparo
+- 🎨 Interface temática e visualmente atrativa
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+### Frontend
+- **HTML** – Estrutura das páginas
+- **CSS** – Estilização e identidade visual do projeto
+- **JavaScript** – Interatividade, lógica do conversor e integração com a IA
+
+### Outros Recursos
+- **Inteligência Artificial** – Suporte ao usuário para dúvidas culinárias
+- **Design responsivo** – Melhor adaptação a diferentes tamanhos de tela
+
+---
+
+## 🎯 Objetivo do Projeto
+
+O Grimório Culinário foi desenvolvido com o objetivo de:
+- Criar uma experiência diferenciada para visualização de receitas
+- Aplicar conceitos de desenvolvimento web frontend
+- Explorar usabilidade, design temático e interatividade
+- Integrar recursos inteligentes para apoio ao usuário
+
+---
+
+## 📄 Licença
+
+Este projeto é destinado a fins **educacionais** e de **portfólio**, sendo livre para estudo e adaptações.
+
 
 **Prerequisites:**  Node.js
 
